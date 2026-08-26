@@ -2,48 +2,58 @@
 
 <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/Overview.png" alt="NAWA — 방한 외국인 관광객의 탐색부터 여행 후 소비 기록까지. 탐색·여정·동행·결제와 정산·리포트 다섯 기능을 제공한다">
 
-**[서비스 열기 →](https://na-wa.cloud)** · KB IT's Your Life 7기 파이널 프로젝트
+<a href="https://na-wa.cloud"><img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/logo.svg" width="56" alt="NA-WA 앱 아이콘"></a>
 
-`English` `日本語` `繁體中文` `Tiếng Việt`
+**[NA-WA와 여행 시작하기](https://na-wa.cloud)**
+
+브라우저에서 열고 홈 화면에 추가하면 앱으로 설치된다
+
+![status](https://img.shields.io/badge/status-live-3bbe7a?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-installable-5a0fc8?style=flat-square&logo=pwa&logoColor=white)
+![locales](https://img.shields.io/badge/locales-en_ja_zh--TW_vi-318cd5?style=flat-square)
+
+KB IT's Your Life 7기 최종 프로젝트
 
 </div>
 
 ---
 
-## 무엇을 해결하는가
+## 📱 프로젝트 소개
 
-여행 중에 쓴 돈은 여정과 떨어져 있으면 정리되지 않는다. 결제는 각자 앱에서 한다.
-누가 얼마를 냈는지는 메신저에 흩어진다. 정산은 집에 돌아와서 한다.
+여행자는 여정을 한 앱에서 짜고, 돈은 다른 앱에서 쓴다. 누가 얼마를 냈는지는 메신저에
+흩어진다. 정산은 집에 돌아와서 한다.
 
 NA-WA는 **여정을 짜는 곳과 돈을 쓰는 곳을 한 앱에 둔다.** 이벤트를 찾아 여정에 담고,
 같이 갈 사람을 모은다. 현장에서 QR로 결제하면 그 결제가 곧 정산 대상이 된다.
 여행이 끝나면 같은 기록이 리포트가 된다.
 
-서비스 언어는 영어·일본어·번체중국어·베트남어 넷이다. **한국어는 서비스 언어가 아니다** —
+서비스 언어는 영어·일본어·중국어(번체)·베트남어 넷이다. **한국어는 서비스 언어가 아니다** —
 한국을 여행하는 외국인이 쓰는 앱이기 때문이다.
 
 ## 화면
+
+여행자는 탐색에서 리포트까지 여섯 화면을 지난다.
 
 |                                                                               `01` 탐색                                                                                |                                                                                  `02` 여정                                                                                  |                                                                                    `03` 동행                                                                                     |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-explore.png" width="200" alt="이벤트와 장소를 지역·분류로 걸러 찾는 탐색 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-journey.png" width="200" alt="진행 중인 여정을 티켓 모양 카드로 보여주는 목록 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-appointment.png" width="200" alt="이벤트마다 열린 약속을 사용 언어로 걸러 참여하는 화면"> |
 |                                                         파이프라인이 매일 채우는<br>이벤트에서 갈 곳을 고른다                                                          |                                                               고른 이벤트와 장소를<br>날짜별 일정으로 담는다                                                                |                                                                   같은 언어를 쓰는<br>여행자를 모아 함께 간다                                                                    |
 
-|                                                                                  `04` 결제                                                                                  |                                                                                       `04` 정산                                                                                        |                                                                                     `05` 리포트                                                                                     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                                                  `04` 결제                                                                                  |                                                                                       `04` 정산                                                                                        |                                                                                      `05` 리포트                                                                                       |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-pay.png" width="200" alt="QR을 찍어 받는 사람과 금액, 결제 후 잔액을 확인하는 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-settlement.png" width="200" alt="결제 하나를 골라 참여자에게 균등 분할로 정산을 요청하는 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-report-en.png" width="200" alt="여행이 끝난 뒤 소비 유형과 분류별 지출을 보여주는 리포트 화면"> |
-|                                                            지갑 포인트로 QR 결제하고<br>소비 분류를 함께 남긴다                                                             |                                                                      남긴 결제를 골라<br>나눠 낼 사람에게 보낸다                                                                       |                                                                      소비 기록이 그대로<br>여행 리포트가 된다                                                                       |
+|                                                            지갑 포인트로 QR 결제하고<br>소비 분류를 함께 남긴다                                                             |                                                                      남긴 결제를 골라<br>나눠 낼 사람에게 보낸다                                                                       |                                                                        소비 기록이 그대로<br>여행 리포트가 된다                                                                        |
 
-## 네 개 언어를 말이 아니라 화면으로
+## 화면은 네 개 언어로 바뀐다
 
 네 장 모두 같은 리포트 화면이다. UI 문구뿐 아니라 소비 분류와 분석 문장까지 로케일마다
 다시 쓴다. `#FLAVORSEEKER` 같은 칭호는 일부러 번역하지 않는다.
 
-| English | 日本語 | 繁體中文 | Tiếng Việt |
-| :-----: | :----: | :------: | :--------: |
+|                                                                      English                                                                       |                                                                              日本語                                                                              |                                                                                繁體中文                                                                                |                                                                             Tiếng Việt                                                                             |
+| :------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-report-en.png" width="180" alt="영어로 표시된 리포트 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-report-ja.png" width="180" alt="같은 리포트 화면을 일본어로 표시한 모습"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-report-zhTW.png" width="180" alt="같은 리포트 화면을 번체중국어로 표시한 모습"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-report-vi.png" width="180" alt="같은 리포트 화면을 베트남어로 표시한 모습"> |
 
-## 구조
+## ⛓️ 구조
 
 NA-WA는 서비스와 수집, 두 시스템으로 돌아간다. 운영 MySQL이 컨테이너 안에만 열려 있어
 **수집 파이프라인은 백엔드의 적재 API 하나로만 데이터를 넘긴다.** 두 데이터베이스를 잇는
@@ -63,7 +73,9 @@ NA-WA는 서비스와 수집, 두 시스템으로 돌아간다. 운영 MySQL이 
 
 </details>
 
-## 저장소
+## 📂 저장소
+
+서비스와 수집 파이프라인을 따로 둔다. 조직 공통 설정은 세 번째 저장소에 모은다.
 
 | 저장소                                                           | 내용                                                     |
 | ---------------------------------------------------------------- | -------------------------------------------------------- |
@@ -71,27 +83,26 @@ NA-WA는 서비스와 수집, 두 시스템으로 돌아간다. 운영 MySQL이 
 | [**NA-WA-crawler**](https://github.com/T-ravelers/NA-WA-crawler) | 이벤트·장소를 모아 네 언어로 번역해 매일 넣는 파이프라인 |
 | [**.github**](https://github.com/T-ravelers/.github)             | 조직 공통 Issue·PR 템플릿                                |
 
-## 기술 스택
+## 🛠️ 기술 스택
 
-| 영역     | 기술                                                                    |
-| -------- | ----------------------------------------------------------------------- |
-| Frontend | Vue 3.5 · TypeScript 6 · Vite 8 · Tailwind CSS 4 · TanStack Query · PWA |
-| Backend  | Java 17 · Spring MVC 5.3 · MyBatis · MySQL 8.4 · Redis 7 · Tomcat 9     |
-| Pipeline | n8n · PostgreSQL 16 · OpenAI 번역                                       |
-| 배포     | Vercel(프론트) · AWS EC2 + Docker Compose + Nginx(백엔드·파이프라인)    |
+| 영역             | 기술                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Frontend         | ![Vue](https://img.shields.io/badge/Vue_3.5-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript_6-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack_Query_5-FF4154?style=flat-square&logo=reactquery&logoColor=white)                                                    |
+| Backend          | ![Java](https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring_MVC_5.3-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis_3.5-2E2E2B?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL_8.4-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis_7-FF4438?style=flat-square&logo=redis&logoColor=white) ![Tomcat](https://img.shields.io/badge/Tomcat_9-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black) |
+| Crawler Pipeline | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)                                                                                                                                                                                                                                                                                                                             |
+| 배포             | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square) ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)                                                                                                                                                                                                                        |
 
-## 팀
+## 👥 팀
 
-|        |                                            |             |
-| ------ | ------------------------------------------ | ----------- |
-| 정민규 | [@samu9nai](https://github.com/samu9nai)   | FE Lead     |
-| 김정하 | [@jkjungha](https://github.com/jkjungha)   | BE Lead     |
-| 이지은 | [@JIEUN233](https://github.com/JIEUN233)   | Team Leader |
-| 김민건 | [@TIRIOM](https://github.com/TIRIOM)       | Infra       |
-| 오진호 | [@softcatch](https://github.com/softcatch) | PM          |
+| 오진호                                     | 김민건                               | 김정하                                   | 정민규                                   | 이지은                                   |
+| ------------------------------------------ | ------------------------------------ | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| [@softcatch](https://github.com/softcatch) | [@TIRIOM](https://github.com/TIRIOM) | [@jkjungha](https://github.com/jkjungha) | [@samu9nai](https://github.com/samu9nai) | [@JIEUN233](https://github.com/JIEUN233) |
+| Team Leader                                | PM                                   | Backend                                  | FE Lead                                  | Infra                                    |
 
-## 협업
+---
 
-이 저장소에 조직 공통 [Issue 템플릿](https://github.com/T-ravelers/.github/tree/main/.github/ISSUE_TEMPLATE)
-네 종류(bug·feature·task·refactor)와 [PR 템플릿](https://github.com/T-ravelers/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md)이
-있다. 조직 안의 모든 저장소가 이것을 쓴다.
+<div align="center">
+
+**NA-WA** — **나와** 함께하는 한국 여행 🇰🇷
+
+</div>
