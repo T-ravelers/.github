@@ -16,6 +16,7 @@ KB IT's Your Life 7기 최종 프로젝트
 
 > [!TIP]
 > 브라우저에서 열고 홈 화면에 추가하면 앱으로 이용할 수 있습니다.
+
 ---
 
 ## 📱 프로젝트 소개
@@ -27,7 +28,7 @@ NA-WA는 **여정을 짜는 곳과 돈을 쓰는 곳을 한 앱에 모읍니다.
 현장에서 QR로 결제하면 그 결제가 곧 정산 대상이 됩니다. <br>
 여행이 끝나면 같은 기록이 리포트가 됩니다.
 
-## 📸 화면
+## 📸 흐름
 
 여행자는 탐색에서 리포트까지 여섯 화면을 거치게 됩니다.
 
@@ -36,7 +37,7 @@ NA-WA는 **여정을 짜는 곳과 돈을 쓰는 곳을 한 앱에 모읍니다.
 | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-explore.png" width="200" alt="이벤트와 장소를 지역·분류로 걸러 찾는 탐색 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-journey.png" width="200" alt="진행 중인 여정을 티켓 모양 카드로 보여주는 목록 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-appointment.png" width="200" alt="이벤트마다 열린 약속을 사용 언어로 걸러 참여하는 화면"> |
 |                                                         파이프라인이 매일 채우는<br>이벤트에서 갈 곳을 선택해요                                                          |                                                               고른 이벤트와 장소를<br>날짜별 일정으로 담아요                                                                |                                                                   같은 언어를 쓰는<br>여행자를 모아 함께 가요                                                                    |
 
-|                                                                                  `04` 결제                                                                                  |                                                                                       `04` 정산                                                                                        |                                                                                      `05` 리포트                                                                                       |
+|                                                                                  `04` 결제                                                                                  |                                                                                       `05` 정산                                                                                        |                                                                                      `06` 리포트                                                                                       |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-pay.png" width="200" alt="QR을 찍어 받는 사람과 금액, 결제 후 잔액을 확인하는 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-settlement.png" width="200" alt="결제 하나를 골라 참여자에게 균등 분할로 정산을 요청하는 화면"> | <img src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/screen-report-en.png" width="200" alt="여행이 끝난 뒤 소비 유형과 분류별 지출을 보여주는 리포트 화면"> |
 |                                                            지갑 포인트로 QR 결제하고<br>소비 분류를 함께 남겨요                                                             |                                                                      남긴 결제를 골라<br>나눠 낼 사람에게 보내요                                                                       |                                                                        소비 기록이 그대로<br>여행 리포트가 돼요                                                                        |
@@ -64,7 +65,10 @@ NA-WA는 서비스와 수집, 두 시스템으로 돌아갑니다. <br>
   <img alt="여행자가 쓰는 NA-WA 앱은 백엔드를 거쳐 MySQL과 Redis에 닿고, 별도 EC2에서 매일 04시에 도는 수집 파이프라인은 PostgreSQL에 쌓은 뒤 적재 API 하나로만 백엔드에 넘긴다" src="https://raw.githubusercontent.com/T-ravelers/.github/main/profile/img/architecture-light.png">
 </picture>
 
+<br>
+
 <details>
+
 <summary><b>서비스 운영 EC2의 안쪽 배포 구조: 펼쳐서 확인하기</b></summary>
 
 <br>
