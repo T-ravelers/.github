@@ -10,14 +10,14 @@
 ![PWA](https://img.shields.io/badge/PWA-installable-5a0fc8?style=flat-square&logo=pwa&logoColor=white)
 ![locales](https://img.shields.io/badge/locales-en_ja_zh--TW_vi-318cd5?style=flat-square)
 
-KB IT's Your Life 7기 최종 프로젝트
-
 </div>
 
 > [!TIP]
 > 브라우저에서 열고 홈 화면에 추가하면 앱으로 이용할 수 있습니다.
 
 ---
+
+## KB IT's Your Life 7기 최종 프로젝트 🏆 최우수 프로젝트 수상
 
 ## 📱 프로젝트 소개
 > - 여행자는 여정을 한 앱에서 짜고, 돈은 다른 앱에서 씁니다.
